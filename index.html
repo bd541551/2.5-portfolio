@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Anthony Tang professional portfolio featuring Ridge Regression WIP forecasting and an AI methodology comparison." />
+  <meta name="description" content="Anthony Tang professional portfolio featuring Ridge Regression WIP forecasting, AI methodology comparison, and human bias mitigation in machine learning." />
   <title>Anthony Tang | Applied AI & Machine Learning Portfolio</title>
   <style>
     :root {
@@ -17,6 +17,7 @@
       --white: #ffffff;
       --green: #047857;
       --purple: #7c3aed;
+      --amber: #d97706;
       --shadow: 0 18px 45px rgba(15, 23, 42, 0.10);
     }
 
@@ -431,8 +432,6 @@
       background: var(--blue-dark);
     }
 
-
-
     /* Artifact 3: Ridge Regression forecasting */
     .artifact3-shell {
       position: relative;
@@ -458,6 +457,31 @@
       pointer-events: none;
     }
 
+    /* Artifact 4: Navigating Human Bias */
+    .artifact4-shell {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      background:
+        radial-gradient(circle at 92% 8%, rgba(217,119,6,0.10), transparent 28%),
+        linear-gradient(145deg, #ffffff, #fffbeb);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .artifact4-shell::after {
+      content: "04";
+      position: absolute;
+      right: 24px;
+      top: -38px;
+      font-size: 10rem;
+      line-height: 1;
+      font-weight: 900;
+      color: rgba(217,119,6,0.055);
+      pointer-events: none;
+    }
+
     .artifact-badge {
       display: inline-flex;
       align-items: center;
@@ -472,7 +496,13 @@
       text-transform: uppercase;
     }
 
-    .artifact3-title {
+    .artifact-badge-amber {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .artifact3-title,
+    .artifact4-title {
       max-width: 850px;
       margin: 18px 0 12px;
       font-size: clamp(2rem, 4.8vw, 3.5rem);
@@ -480,7 +510,8 @@
       letter-spacing: -0.045em;
     }
 
-    .artifact3-intro {
+    .artifact3-intro,
+    .artifact4-intro {
       max-width: 880px;
       color: var(--slate);
       font-size: 1.08rem;
@@ -639,7 +670,8 @@
         bottom: -17px;
       }
 
-      .artifact3-shell {
+      .artifact3-shell,
+      .artifact4-shell {
         padding: 24px;
       }
 
@@ -678,6 +710,7 @@
     <div class="nav-inner">
       <div class="brand">Anthony Tang · Professional Portfolio</div>
       <div class="nav-links">
+        <a href="#artifact4">Artifact 4</a>
         <a href="#artifact3">Artifact 3</a>
         <a href="#about">About</a>
         <a href="#artifact">Artifact 2</a>
@@ -688,11 +721,11 @@
 
   <header class="hero">
     <div class="hero-inner">
-      <div class="eyebrow">Professional Portfolio · Artifacts 2 &amp; 3</div>
+      <div class="eyebrow">Professional Portfolio · Artifacts 2, 3 &amp; 4</div>
       <h1>Applied AI &amp; Machine Learning</h1>
       <p class="hero-subtitle">
         A portfolio of practical AI work spanning predictive modeling, model selection,
-        business problem framing, performance evaluation, and stakeholder communication.
+        human bias mitigation, data quality governance, and stakeholder communication.
       </p>
       <div class="hero-meta">
         <span class="meta-chip">Anthony Tang</span>
@@ -704,6 +737,64 @@
 
   <main>
     <div class="container">
+
+      <!-- Artifact 4: Navigating Human Bias & Data Challenges -->
+      <section id="artifact4">
+        <div class="artifact4-shell">
+          <div class="artifact-badge artifact-badge-amber">Artifact 4 · Ethical AI &amp; Governance</div>
+          <h2 class="artifact4-title">Navigating Human Bias &amp; Data Challenges in Machine Learning</h2>
+          <p class="artifact4-intro">
+            This artifact evaluates how human decisions, dataset selection pipelines, and cognitive
+            blind spots introduce bias into artificial intelligence systems. It establishes proactive
+            engineering frameworks and longitudinal monitoring to ensure equitable, responsible deployment.
+          </p>
+
+          <div class="project-detail-grid">
+            <article class="detail-panel">
+              <h3>Objective &amp; Value Proposition</h3>
+              <p>
+                To critically examine the misconception that data and code are inherently neutral. As a data
+                professional, I believe that true technical excellence requires taking ownership of the
+                downstream human impact of our systems.
+              </p>
+              <p>
+                By embedding transparency, rigorous data provenance, and bias auditing directly into our
+                development lifecycle, we build trustworthy systems that serve all users equitably rather
+                than amplifying historical disparities.
+              </p>
+            </article>
+
+            <article class="detail-panel">
+              <h3>Process &amp; Implementation</h3>
+              <ul>
+                <li><strong>Data Auditing &amp; Ingestion:</strong> Shifted data audits left into the ingestion phase to tackle missing populations and imbalanced distributions early.</li>
+                <li><strong>Bias Mitigation Frameworks:</strong> Designed longitudinal monitoring, scenario-based edge testing, and role separation to prevent confirmation bias.</li>
+                <li><strong>Collaborative Inclusion:</strong> Promoted cross-functional governance structures to foster constructive dissent and shared accountability.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="skills" style="margin-top: 24px;">
+            <span class="skill">Python</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Data Pipelines</span>
+            <span class="skill">Fairness Metrics</span>
+            <span class="skill">Model Explainability</span>
+            <span class="skill">Ethical AI Governance</span>
+            <span class="skill">Role Separation</span>
+          </div>
+
+          <div class="artifact-reflection" style="border-left-color: var(--amber); background: #fffbeb;">
+            <h3 style="color: #92400e; margin-bottom: 8px;">Artifact 4 Reflection</h3>
+            <p style="color: #78350f; margin-bottom: 0;">
+              Studying human bias in machine learning reshaped how I view data pipelines. Technical metrics like overall
+              accuracy can easily mask severe systemic failures for minority or underrepresented user segments. Implementing
+              role separation—ensuring that model developers are not the sole arbiters of fairness—and shifting data audits
+              to the earliest ingestion phase are essential practices for building reliable, socially responsible AI systems.
+            </p>
+          </div>
+        </div>
+      </section>
 
       <section id="artifact3">
         <div class="artifact3-shell">
@@ -1148,8 +1239,10 @@
         <strong>Anthony Tang</strong><br />
         Data Analyst · Data Scientist · Cross-Border Trade Consultant
       </div>
-      <div>Professional Portfolio · Artifacts 2 &amp; 3</div>
+      <div>Professional Portfolio · Artifacts 2, 3 &amp; 4</div>
     </div>
   </footer>
+</body>
+</html>
 </body>
 </html>
