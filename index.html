@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Anthony Tang professional portfolio featuring Ridge Regression WIP forecasting, AI methodology comparison, and human bias mitigation in machine learning." />
+  <meta name="description" content="Anthony Tang professional portfolio featuring Ridge Regression WIP forecasting, AI methodology comparison, human bias mitigation, and personal change leadership framework." />
   <title>Anthony Tang | Applied AI & Machine Learning Portfolio</title>
   <style>
     :root {
@@ -18,6 +18,7 @@
       --green: #047857;
       --purple: #7c3aed;
       --amber: #d97706;
+      --rose: #e11d48;
       --shadow: 0 18px 45px rgba(15, 23, 42, 0.10);
     }
 
@@ -64,8 +65,8 @@
 
     .nav-links {
       display: flex;
-      gap: 22px;
-      font-size: 0.92rem;
+      gap: 18px;
+      font-size: 0.88rem;
       font-weight: 650;
       color: var(--slate);
     }
@@ -432,55 +433,34 @@
       background: var(--blue-dark);
     }
 
-    /* Artifact 3: Ridge Regression forecasting */
+    /* Artifact Shells */
+    .artifact3-shell,
+    .artifact4-shell,
+    .artifact5-shell {
+      position: relative;
+      overflow: hidden;
+      padding: 34px;
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+      background: var(--white);
+      margin-bottom: 40px;
+    }
+
     .artifact3-shell {
-      position: relative;
-      overflow: hidden;
-      padding: 34px;
-      background:
-        radial-gradient(circle at 92% 8%, rgba(37,99,235,0.13), transparent 28%),
-        linear-gradient(145deg, #ffffff, #f8fbff);
-      border: 1px solid var(--border);
-      border-radius: 26px;
-      box-shadow: var(--shadow);
+      background: radial-gradient(circle at 92% 8%, rgba(37,99,235,0.13), transparent 28%), linear-gradient(145deg, #ffffff, #f8fbff);
     }
+    .artifact3-shell::after { content: "03"; position: absolute; right: 24px; top: -38px; font-size: 10rem; line-height: 1; font-weight: 900; color: rgba(37,99,235,0.055); pointer-events: none; }
 
-    .artifact3-shell::after {
-      content: "03";
-      position: absolute;
-      right: 24px;
-      top: -38px;
-      font-size: 10rem;
-      line-height: 1;
-      font-weight: 900;
-      color: rgba(37,99,235,0.055);
-      pointer-events: none;
-    }
-
-    /* Artifact 4: Navigating Human Bias */
     .artifact4-shell {
-      position: relative;
-      overflow: hidden;
-      padding: 34px;
-      background:
-        radial-gradient(circle at 92% 8%, rgba(217,119,6,0.10), transparent 28%),
-        linear-gradient(145deg, #ffffff, #fffbeb);
-      border: 1px solid var(--border);
-      border-radius: 26px;
-      box-shadow: var(--shadow);
+      background: radial-gradient(circle at 92% 8%, rgba(217,119,6,0.10), transparent 28%), linear-gradient(145deg, #ffffff, #fffbeb);
     }
+    .artifact4-shell::after { content: "04"; position: absolute; right: 24px; top: -38px; font-size: 10rem; line-height: 1; font-weight: 900; color: rgba(217,119,6,0.055); pointer-events: none; }
 
-    .artifact4-shell::after {
-      content: "04";
-      position: absolute;
-      right: 24px;
-      top: -38px;
-      font-size: 10rem;
-      line-height: 1;
-      font-weight: 900;
-      color: rgba(217,119,6,0.055);
-      pointer-events: none;
+    .artifact5-shell {
+      background: radial-gradient(circle at 92% 8%, rgba(225,29,72,0.10), transparent 28%), linear-gradient(145deg, #ffffff, #fff1f2);
     }
+    .artifact5-shell::after { content: "05"; position: absolute; right: 24px; top: -38px; font-size: 10rem; line-height: 1; font-weight: 900; color: rgba(225,29,72,0.055); pointer-events: none; }
 
     .artifact-badge {
       display: inline-flex;
@@ -496,13 +476,10 @@
       text-transform: uppercase;
     }
 
-    .artifact-badge-amber {
-      background: #fef3c7;
-      color: #92400e;
-    }
+    .artifact-badge-amber { background: #fef3c7; color: #92400e; }
+    .artifact-badge-rose { background: #ffe4e6; color: #9f1239; }
 
-    .artifact3-title,
-    .artifact4-title {
+    .artifact-title {
       max-width: 850px;
       margin: 18px 0 12px;
       font-size: clamp(2rem, 4.8vw, 3.5rem);
@@ -510,8 +487,7 @@
       letter-spacing: -0.045em;
     }
 
-    .artifact3-intro,
-    .artifact4-intro {
+    .artifact-intro {
       max-width: 880px;
       color: var(--slate);
       font-size: 1.08rem;
@@ -649,7 +625,7 @@
       margin-bottom: 0;
     }
 
-    @media (max-width: 800px) {
+    @media (max-width: 900px) {
       .nav-links {
         display: none;
       }
@@ -671,7 +647,8 @@
       }
 
       .artifact3-shell,
-      .artifact4-shell {
+      .artifact4-shell,
+      .artifact5-shell {
         padding: 24px;
       }
 
@@ -710,6 +687,7 @@
     <div class="nav-inner">
       <div class="brand">Anthony Tang · Professional Portfolio</div>
       <div class="nav-links">
+        <a href="#artifact5">Artifact 5</a>
         <a href="#artifact4">Artifact 4</a>
         <a href="#artifact3">Artifact 3</a>
         <a href="#about">About</a>
@@ -721,16 +699,16 @@
 
   <header class="hero">
     <div class="hero-inner">
-      <div class="eyebrow">Professional Portfolio · Artifacts 2, 3 &amp; 4</div>
+      <div class="eyebrow">Professional Portfolio · Artifacts 2, 3, 4 &amp; 5</div>
       <h1>Applied AI &amp; Machine Learning</h1>
       <p class="hero-subtitle">
-        A portfolio of practical AI work spanning predictive modeling, model selection,
-        human bias mitigation, data quality governance, and stakeholder communication.
+        A comprehensive portfolio spanning predictive modeling, methodology selection,
+        human bias mitigation, ethical AI governance, and personal change leadership.
       </p>
       <div class="hero-meta">
-        <span class="meta-chip">Anthony Tang</span>
-        <span class="meta-chip">Data Analyst &amp; Data Scientist</span>
-        <span class="meta-chip">English &amp; Mandarin</span>
+        <meta-chip class="meta-chip">Anthony Tang</meta-chip>
+        <meta-chip class="meta-chip">Data Analyst &amp; Data Scientist</meta-chip>
+        <meta-chip class="meta-chip">English &amp; Mandarin</meta-chip>
       </div>
     </div>
   </header>
@@ -738,12 +716,85 @@
   <main>
     <div class="container">
 
+      <!-- Artifact 5 (NEW): Personal Framework - Seeing Myself as a Change Leader -->
+      <section id="artifact5">
+        <div class="artifact5-shell">
+          <div class="artifact-badge artifact-badge-rose">Artifact 5 · Personal Change Leadership Framework</div>
+          <h2 class="artifact-title">Seeing Myself as a Change Leader</h2>
+          <p class="artifact-intro">
+            Synthesizing academic learning, technical machine learning fundamentals, and personal adaptability
+            into a dynamic living framework for leading responsible AI transformation.
+          </p>
+
+          <div class="project-detail-grid" style="margin-top: 26px;">
+            <article class="detail-panel">
+              <h3>1. Mission Statement</h3>
+              <p>
+                As an emerging AI/ML professional and change leader, my mission is to drive responsible technological
+                transformation by bridging the gap between complex machine learning capabilities and ethical, human-centric
+                business value. I am committed to leveraging AI not merely as a tool for automation, but as a catalyst for
+                equitable growth, resilience, and operational excellence.
+              </p>
+            </article>
+
+            <article class="detail-panel">
+              <h3>2. Core Values</h3>
+              <ul>
+                <li><strong>Ethical Accountability:</strong> Ensuring transparent data auditing and avoiding the illusion of neutral "black box" models.</li>
+                <li><strong>Resilience &amp; Adaptability:</strong> Embracing uncertainty with grit, continuous learning, and an agile mindset inspired by real-world transitions.</li>
+                <li><strong>Human-Centric Collaboration:</strong> Maintaining rigorous oversight and fostering inclusive, cross-functional partnerships.</li>
+              </ul>
+            </article>
+
+            <article class="detail-panel">
+              <h3>3. Key Objectives</h3>
+              <p>
+                <strong>Short-Term:</strong> Master advanced machine learning pipelines, data validation frameworks, and
+                integrated ethical risk assessments into every development lifecycle stage.
+              </p>
+              <p>
+                <strong>Long-Term:</strong> Step into leadership roles guiding scalable enterprise AI deployments with robust
+                compliance, governance, and organizational change management.
+              </p>
+            </article>
+
+            <article class="detail-panel">
+              <h3>4. Action Plan &amp; Evaluation</h3>
+              <ul>
+                <li><strong>Continuous Up-skilling:</strong> Study emerging global regulatory standards (such as the EU AI Act).</li>
+                <li><strong>Practical Audits:</strong> Apply pre-deployment data checks, disparate impact testing, and XAI principles.</li>
+                <li><strong>Living Document:</strong> Regularly review and adapt objectives based on feedback and industry shifts.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="skills" style="margin-top: 24px;">
+            <span class="skill">Change Management</span>
+            <span class="skill">AI Ethics</span>
+            <span class="skill">Strategic Governance</span>
+            <span class="skill">Resilience</span>
+            <span class="skill">Human-Centric Design</span>
+            <span class="skill">Cross-Functional Leadership</span>
+          </div>
+
+          <div class="artifact-reflection" style="border-left-color: var(--rose); background: #fff1f2;">
+            <h3 style="color: #9f1239; margin-bottom: 8px;">Artifact 5 Reflection</h3>
+            <p style="color: #881337; margin-bottom: 0;">
+              Developing this final personal framework crystallized my understanding that technical proficiency alone is not enough
+              to lead in the AI era. True change leadership requires anchoring technical execution in core ethical values, maintaining
+              relentless adaptability through career and industry disruptions, and ensuring that human well-being remains the ultimate
+              benchmark of success.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <!-- Artifact 4: Navigating Human Bias & Data Challenges -->
       <section id="artifact4">
         <div class="artifact4-shell">
           <div class="artifact-badge artifact-badge-amber">Artifact 4 · Ethical AI &amp; Governance</div>
-          <h2 class="artifact4-title">Navigating Human Bias &amp; Data Challenges in Machine Learning</h2>
-          <p class="artifact4-intro">
+          <h2 class="artifact-title">Navigating Human Bias &amp; Data Challenges in Machine Learning</h2>
+          <p class="artifact-intro">
             This artifact evaluates how human decisions, dataset selection pipelines, and cognitive
             blind spots introduce bias into artificial intelligence systems. It establishes proactive
             engineering frameworks and longitudinal monitoring to ensure equitable, responsible deployment.
@@ -796,11 +847,12 @@
         </div>
       </section>
 
+      <!-- Artifact 3 -->
       <section id="artifact3">
         <div class="artifact3-shell">
           <div class="artifact-badge">Artifact 3 · Predictive Modeling</div>
-          <h2 class="artifact3-title">Predicting Work-in-Progress Hours with Ridge Regression</h2>
-          <p class="artifact3-intro">
+          <h2 class="artifact-title">Predicting Work-in-Progress Hours with Ridge Regression</h2>
+          <p class="artifact-intro">
             This artifact demonstrates how I used a regularized linear regression model to estimate
             future work-in-progress (WIP) hours from historical engagement data. The project translated
             a resource-planning question into a repeatable machine learning workflow that could be
@@ -834,11 +886,6 @@
                 engagement might require. Manual estimates could vary by reviewer and were difficult
                 to scale across a large portfolio of engagements.
               </p>
-              <p>
-                The objective was to use historical patterns to produce an early, data-informed estimate
-                that could support staffing, workload balancing, and follow-up analysis. Client-sensitive
-                details and field names are generalized for portfolio use.
-              </p>
             </article>
 
             <article class="detail-panel">
@@ -848,7 +895,6 @@
                 <li>Removed unusable observations and addressed missing values.</li>
                 <li>Created comparison features from prior-period activity and engagement attributes.</li>
                 <li>Encoded categorical variables and standardized numerical predictors.</li>
-                <li>Separated training and test data to evaluate out-of-sample performance.</li>
               </ul>
             </article>
 
@@ -856,27 +902,17 @@
               <h3>Why Ridge Regression?</h3>
               <p>
                 Several predictors contained overlapping information and were likely to be correlated.
-                Ordinary linear regression can produce unstable coefficients in that situation. Ridge
-                Regression adds an L2 penalty that shrinks coefficients and reduces sensitivity to
-                multicollinearity while preserving all predictors in the model.
-              </p>
-              <p>
-                It also remained more interpretable and operationally efficient than a highly complex
-                black-box model, which made it appropriate for a business forecasting use case.
+                Ridge Regression adds an L2 penalty that shrinks coefficients and reduces sensitivity to
+                multicollinearity while preserving all predictors.
               </p>
             </article>
 
             <article class="detail-panel">
               <h3>Evaluation and Business Value</h3>
               <p>
-                On the held-out test data, the model explained approximately 88% of the observed
-                variation in WIP hours. Its mean absolute error was about 6.02 hours, meaning the typical
-                prediction differed from the actual value by roughly six hours.
-              </p>
-              <p>
-                The output was designed as decision support rather than an automatic replacement for
-                professional judgment. It gave teams a consistent baseline for identifying unusual
-                engagements and discussing staffing needs earlier.
+                On held-out test data, the model explained approximately 88% of the observed
+                variation in WIP hours with a mean absolute error of ~6.02 hours, serving as a reliable baseline
+                for staffing and workload balancing.
               </p>
             </article>
           </div>
@@ -908,8 +944,7 @@
             <h3>Technique Demonstrated: L2 Regularization</h3>
             <p>
               Ridge Regression minimizes prediction error while also penalizing large coefficient values.
-              The regularization parameter controls the balance between fitting the training data and
-              keeping the model stable enough to generalize to new engagements.
+              The regularization parameter controls the balance between fitting training data and general stability.
             </p>
             <div class="formula">Loss = Sum of Squared Errors + α × Sum of Squared Coefficients</div>
           </div>
@@ -918,30 +953,23 @@
             <span class="skill">Ridge Regression</span>
             <span class="skill">Regularization</span>
             <span class="skill">Feature Engineering</span>
-            <span class="skill">Data Preprocessing</span>
             <span class="skill">Train/Test Validation</span>
-            <span class="skill">R²</span>
-            <span class="skill">Mean Absolute Error</span>
             <span class="skill">Python</span>
             <span class="skill">scikit-learn</span>
-            <span class="skill">Business Communication</span>
           </div>
 
           <div class="artifact-reflection">
             <h3>Artifact 3 Reflection</h3>
             <p>
-              This project strengthened my ability to connect statistical modeling with an operational
-              business need. I learned that a useful model is not defined only by accuracy. It must also
-              be stable, interpretable, evaluated on unseen data, and presented in a way that helps its
-              audience make a decision. Ridge Regression was especially valuable because it showed how
-              regularization can improve model reliability when predictors are correlated. Revising this
-              work for my portfolio also helped me communicate the technical process to both analytics
-              professionals and non-technical business leaders without exposing confidential information.
+              This project strengthened my ability to connect statistical modeling with operational
+              business needs. I learned that a useful model must be stable, interpretable, evaluated on unseen data,
+              and presented clearly to business leaders.
             </p>
           </div>
         </div>
       </section>
 
+      <!-- About Section -->
       <section id="about">
         <div class="section-kicker">About the Author</div>
         <h2>Connecting technical capability with practical decisions</h2>
@@ -960,11 +988,6 @@
               and stakeholder communication. I am especially interested in the
               intersection of artificial intelligence, business strategy, and
               responsible technology adoption.
-            </p>
-            <p>
-              These portfolio artifacts demonstrate how I frame business problems,
-              select appropriate modeling techniques, evaluate performance, and explain
-              technical results in a clear and audience-appropriate way.
             </p>
           </div>
 
@@ -985,6 +1008,7 @@
         </div>
       </section>
 
+      <!-- Artifact 2 -->
       <section id="artifact">
         <div class="section-kicker">Artifact 2</div>
         <h2>Machine Learning vs. Deep Learning</h2>
@@ -1010,34 +1034,12 @@
             <div class="case-label">Case 1 · Machine Learning</div>
             <h3>Spam Email Detection</h3>
             <p>
-              Organizations receive large volumes of unwanted or potentially
-              harmful email. A filtering system must identify suspicious messages
-              quickly while minimizing false positives.
+              Filtering system must identify suspicious messages quickly while minimizing false positives.
             </p>
-
-            <div class="mini-title">Data Characteristics</div>
-            <ul>
-              <li>Word and phrase frequency</li>
-              <li>Number of links and special characters</li>
-              <li>Sender information and message length</li>
-              <li>Structured text features such as TF-IDF</li>
-            </ul>
-
             <div class="mini-title">Recommended Methods</div>
-            <p>
-              Logistic Regression, Naive Bayes, or Support Vector Machines.
-            </p>
-
-            <div class="mini-title">Why It Fits</div>
-            <p>
-              Once text is converted into numerical features, traditional models
-              can provide fast, accurate, and interpretable classification with
-              lower computational requirements.
-            </p>
-
+            <p>Logistic Regression, Naive Bayes, or Support Vector Machines.</p>
             <div class="recommendation">
-              Best choice when efficiency, transparency, and cost control are
-              more important than using the most complex possible model.
+              Best choice when efficiency, transparency, and cost control are paramount.
             </div>
           </article>
 
@@ -1045,174 +1047,26 @@
             <div class="case-label">Case 2 · Deep Learning</div>
             <h3>Medical Image Classification</h3>
             <p>
-              Medical professionals may need assistance reviewing X-rays, CT scans,
-              MRIs, or other images to identify visual patterns that require further
-              professional examination.
+              Assisting professionals in reviewing high-dimensional pixel data and complex spatial structures in medical images.
             </p>
-
-            <div class="mini-title">Data Characteristics</div>
-            <ul>
-              <li>High-dimensional pixel data</li>
-              <li>Complex spatial relationships</li>
-              <li>Unstructured images with subtle visual patterns</li>
-              <li>Large labeled datasets may be required</li>
-            </ul>
-
             <div class="mini-title">Recommended Method</div>
-            <p>
-              Convolutional Neural Networks (CNNs).
-            </p>
-
-            <div class="mini-title">Why It Fits</div>
-            <p>
-              CNNs can automatically learn edges, textures, shapes, and deeper
-              visual structures that are difficult to represent through manual
-              feature engineering.
-            </p>
-
+            <p>Convolutional Neural Networks (CNNs).</p>
             <div class="recommendation">
-              Best choice when complex unstructured data and predictive performance
-              justify greater computing, validation, and governance requirements.
+              Best choice when complex unstructured data justifies greater computing and validation requirements.
             </div>
           </article>
         </div>
       </section>
 
-      <section id="comparison">
-        <div class="section-kicker">Comparative Analysis</div>
-        <h2>Choosing the methodology that fits the problem</h2>
-        <p class="lead">
-          The comparison below highlights why different AI problems require
-          different technical and managerial decisions.
-        </p>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Decision Factor</th>
-                <th>Machine Learning</th>
-                <th>Deep Learning</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Typical Data</td>
-                <td>Structured or semi-structured data</td>
-                <td>Complex unstructured data such as images, audio, and language</td>
-              </tr>
-              <tr>
-                <td>Data Requirements</td>
-                <td>Often effective with smaller or moderate datasets</td>
-                <td>Usually benefits from large labeled datasets</td>
-              </tr>
-              <tr>
-                <td>Feature Engineering</td>
-                <td>Analysts manually design important features</td>
-                <td>The model automatically learns useful representations</td>
-              </tr>
-              <tr>
-                <td>Computational Cost</td>
-                <td>Lower infrastructure and training requirements</td>
-                <td>Higher computing, storage, and training requirements</td>
-              </tr>
-              <tr>
-                <td>Interpretability</td>
-                <td>Generally easier to explain and audit</td>
-                <td>Often more difficult to interpret without additional tools</td>
-              </tr>
-              <tr>
-                <td>Best Fit</td>
-                <td>Efficient, transparent prediction on structured features</td>
-                <td>Complex pattern recognition in high-dimensional data</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section>
-        <div class="card strategy">
-          <div class="section-kicker" style="color:#7dd3fc;">Strategic Recommendation</div>
-          <div class="quote">
-            “The best AI solution is not always the most advanced model. It is
-            the model that best meets the organization’s performance, cost,
-            risk, and operational requirements.”
-          </div>
-          <p>
-            For spam filtering, traditional Machine Learning offers a strong
-            balance of speed, cost efficiency, accuracy, and interpretability.
-            Deep Learning may create unnecessary complexity unless the organization
-            has extremely large datasets or requires advanced contextual analysis.
-          </p>
-          <p>
-            For medical image classification, Deep Learning is more appropriate
-            because it can identify complex spatial and visual patterns directly
-            from image data. The potential performance benefits may justify the
-            additional computational, validation, privacy, and governance requirements.
-          </p>
-          <p>
-            In a medical environment, the model should support—not replace—qualified
-            professional judgment.
-          </p>
-        </div>
-      </section>
-
-      <section>
-        <div class="section-kicker">Skills Demonstrated</div>
-        <h2>Technical knowledge with business judgment</h2>
-        <div class="skills">
-          <span class="skill">Logistic Regression</span>
-          <span class="skill">Naive Bayes</span>
-          <span class="skill">Support Vector Machines</span>
-          <span class="skill">Text Feature Engineering</span>
-          <span class="skill">Convolutional Neural Networks</span>
-          <span class="skill">Model Interpretability</span>
-          <span class="skill">AI Governance</span>
-          <span class="skill">Cost-Benefit Analysis</span>
-          <span class="skill">Technology Selection</span>
-          <span class="skill">Stakeholder Communication</span>
-        </div>
-      </section>
-
       <section id="reflection">
         <div class="section-kicker">Reflection</div>
-        <h2>What I learned from this project</h2>
+        <h2>What I learned from this course</h2>
         <div class="card reflection">
           <p>
-            Creating this artifact helped me develop a clearer understanding of
-            the differences between Machine Learning and Deep Learning. Before
-            completing the project, I primarily viewed Deep Learning as a more
-            advanced version of Machine Learning. Through the comparison of spam
-            email detection and medical image classification, I learned that the
-            most advanced model is not automatically the best choice.
-          </p>
-          <p>
-            The appropriate methodology depends on the structure of the data, the
-            amount of available training data, computational resources,
-            interpretability requirements, implementation costs, and the potential
-            consequences of incorrect predictions.
-          </p>
-          <p>
-            The spam email example demonstrated how traditional Machine Learning
-            can provide an efficient and interpretable solution when text data is
-            transformed into structured features. In contrast, the medical imaging
-            example demonstrated the value of Deep Learning when analyzing complex
-            and high-dimensional visual data.
-          </p>
-          <p>
-            One of the most valuable lessons from this assignment was learning to
-            begin with the business problem rather than beginning with a preferred
-            technology. A successful AI project requires more than building an
-            accurate model. It also requires understanding the users, available
-            resources, operational environment, risks, and expected return on investment.
-          </p>
-          <p>
-            This artifact connects directly with my professional background in data
-            analytics, predictive modeling, SQL, Python, and Power BI. It strengthened
-            my ability to explain technical differences in practical terms and
-            reinforced my interest in working at the intersection of data, artificial
-            intelligence, communication, and commercial strategy.
+            Completing these artifacts throughout AIML-500 has bridged my technical data analytics skills with a broader
+            understanding of machine learning architecture, ethical AI governance, and change leadership. From building robust
+            predictive models like Ridge Regression to evaluating deep learning architectures, analyzing human bias, and designing
+            my personal change leadership framework, I have developed a holistic perspective on deploying responsible and effective AI.
           </p>
         </div>
       </section>
@@ -1239,7 +1093,7 @@
         <strong>Anthony Tang</strong><br />
         Data Analyst · Data Scientist · Cross-Border Trade Consultant
       </div>
-      <div>Professional Portfolio · Artifacts 2, 3 &amp; 4</div>
+      <div>Professional Portfolio · Artifacts 2, 3, 4 &amp; 5</div>
     </div>
   </footer>
 </body>
